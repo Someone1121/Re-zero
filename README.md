@@ -33,9 +33,10 @@ Right now, `book.html` loads the **entire arc onto a single page**. That's actua
 
 Because this is all static files, it's possible to set up a **Raspberry Pi** to host this project on your local network (or remotely) using a lightweight web server. That way you can read the arcs from other devices instead of only opening `book.html` locally on one computer.
 
-I won't really like if you use these files for a site, but if you do shoutout would be nice. Also I do plan to get an actual website very soon. 
 
 ## Planned Updates
 
 - **Chapter-by-chapter navigation:** Clickable Next/Previous chapter navigation so pages load one chapter at a time instead of dumping the whole arc at once.
 - **Overall optimization:** Breaking up the giant single-page code block to reduce file size, speed up load times, and make everything cleaner and smoother to browse.
+
+I won't really like if you use these files for a site, but if you do shoutout would be nice. Also I do plan to get an actual website very soon. 
