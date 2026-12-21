@@ -1,0 +1,14 @@
+ARC 7 ONLY
+
+Removed entries 117-152 (Arc 8 Chapters 1-36).
+Kept entries 1-116: Arc 7 Chapters 1-110, including 54B-59B.
+
+Open book.html in Chrome. It is a complete reading file on its own.
+To use the original-page snapshot links, place book.html, index.html and
+manifest.json in your existing book folder alongside its chapters folder.
+Snapshot filenames were preserved. The original .mhtml files were not
+uploaded, so this package does not contain or delete those files.
+
+This edits the exported files, not Chapter Keeper's stored browser history.
+Exporting the old saved job again can bring the removed chapters back.
+The manifest is metadata, not a browser-storage import file.
